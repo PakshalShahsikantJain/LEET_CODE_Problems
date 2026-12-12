@@ -27,16 +27,5 @@ void moveZeroes(int * arr,int arrSize)
             right++;
         }
     }
-
-    printf("[");
-    for(i = 0;i < arrSize;i++)
-    {
-        printf("%d",arr[i]);
-        if(i != arrSize - 1)
-        {
-            printf(",");
-        }
-    }
-    printf("]\n");
         
 }
